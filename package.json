@@ -32,7 +32,7 @@
     "react-dnd-html5-backend": "^16.0.1",
     "react-dnd-touch-backend": "^16.0.1",
     "react-dom": "^18.2.0",
-    "react-pdf": "^7.1.2",
+    "react-pdf": "^11.1.0",
     "react-selecto": "^1.22.6",
     "react-toastify": "^9.1.3"
   },
